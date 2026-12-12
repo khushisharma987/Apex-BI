@@ -1,0 +1,6 @@
+{
+  "name": "Apex BI — Sales Data Analysis",
+  "description": "Interactive three-page Power BI-style Sales Data Analysis dashboard powered by a 25,000-record synthetic retail dataset, live DAX measures, cross-filtering, drill-downs, and CSV/Excel exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
